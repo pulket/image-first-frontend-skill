@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image-First Frontend"
+  short_description: "Mockups, assets, then app code"
+  default_prompt: "Use $image-first-frontend to build this product through approved mockups first, generate needed image assets, then implement the UI and working logic with no gradients."
